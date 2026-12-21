@@ -1,4 +1,6 @@
-﻿using static System.Net.Mime.MediaTypeNames;
+﻿using System.Reflection.Metadata;
+using static System.Net.Mime.MediaTypeNames;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Assignment_01_C__adv
 {
@@ -57,7 +59,32 @@ namespace Assignment_01_C__adv
             #endregion
 
 
-           
+            #region Q4
+
+
+            // Q4: What is a generic method? Write Swap<T> method
+
+            // generic method is a method that works with different data types using a type parameter T
+            //static void Swap<T>(ref T a, ref T b)
+            //{
+            //    T temp = a;
+            //    a = b;
+            //    b = temp;
+            //}
+
+
+
+
+
+
+
+
+
+
+            #endregion
+
+
+
 
 
 
