@@ -160,14 +160,29 @@ namespace Assignment_01_C__adv
 
 
             #region Q13
-       // Q13: What does the 'default' keyword do in generics ?
+            // Q13: What does the 'default' keyword do in generics ?
 
-          //  The default keyword returns the default value of a specified type
+            //  The default keyword returns the default value of a specified type
 
             #endregion
 
 
+            #region Q14
 
+
+        //Q14: Write a SafeList < T > that returns default when the index is
+        //       invalid.
+        //SafeList<int> numbers = new SafeList<int>();
+
+        //    numbers.Add(10);
+        //    numbers.Add(20);
+        //    numbers.Add(30);
+
+        //    Console.WriteLine(numbers.Get(0)); 
+        //    Console.WriteLine(numbers.Get(1));  
+        //    Console.WriteLine(numbers.Get(5));  
+           
+            #endregion
 
 
 
