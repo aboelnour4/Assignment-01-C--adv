@@ -109,6 +109,23 @@ namespace Assignment_01_C__adv
             #endregion
 
 
+            #region Q7
+            //Q7: What is the 'struct' constraint? Write an example 
+
+            //struct constraint allows only value types such as int, double and bool
+
+            //Container2<int> c1 = new Container2<int>();
+            //c1.Value = 100;
+
+            //Container2<double> c2 = new Container2<double>();
+            //c2.Value = 11.5;
+
+            //Console.WriteLine(c1.Value);
+            //Console.WriteLine(c2.Value);
+
+
+            #endregion
+
 
 
 
