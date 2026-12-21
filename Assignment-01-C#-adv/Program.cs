@@ -1,4 +1,5 @@
-﻿using System.Reflection.Metadata;
+﻿using System.Data;
+using System.Reflection.Metadata;
 using static System.Net.Mime.MediaTypeNames;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -114,15 +115,46 @@ namespace Assignment_01_C__adv
 
             //struct constraint allows only value types such as int, double and bool
 
-            //Container2<int> c1 = new Container2<int>();
+            //StructContainer<int> c1 = new StructContainer<int>();
             //c1.Value = 100;
 
-            //Container2<double> c2 = new Container2<double>();
+            //StructContainer<double> c2 = new StructContainer<double>();
             //c2.Value = 11.5;
 
             //Console.WriteLine(c1.Value);
             //Console.WriteLine(c2.Value);
 
+
+            #endregion
+
+
+            #region Q8
+
+
+            //ClassContainer<string> c1 = new ClassContainer<string>();
+
+            //c1.Value = "Mahmoud";
+
+            //Console.WriteLine(c1.Value);
+
+
+
+            #endregion
+
+
+            #region Q9
+            //Q9: What is the 'new()' constraint? Write an example. 
+
+
+            //  The new() constraint requires the type to have a public parameterless constructor
+
+        //    class Factory<T> where T : new()
+        //{
+        //    public T Create()
+         //    {
+        //        return new T();
+        //    }
+        //}
 
             #endregion
 
@@ -143,6 +175,7 @@ namespace Assignment_01_C__adv
 
 
 
-        }
+
+    }
     }
 }
