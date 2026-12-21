@@ -84,7 +84,27 @@ namespace Assignment_01_C__adv
             #endregion
 
 
+            #region Q5
+            //static T FindMax<T>(T a, T b) where T : IComparable<T>
+            //{
+            //    return a.CompareTo(b) > 0 ? a : b;
+            //}
 
+            //Console.WriteLine(FindMax(10, 20));
+            //Console.WriteLine(FindMax(50, 30));
+
+
+
+
+            #endregion
+
+            #region Q6
+
+
+
+
+
+            #endregion
 
 
 
