@@ -23,7 +23,7 @@ namespace Assignment_01_C__adv
             #region Q2
 
 
-        //Q2: Write a generic class Container<T> with Add and Get methods
+            //Q2: Write a generic class Container<T> with Add and Get methods
 
 
             //Container<int> container = new Container<int>();
@@ -36,6 +36,28 @@ namespace Assignment_01_C__adv
             #endregion
 
 
+            #region Q3
+            //Pair<int, string> pair = new Pair<int, string>();
+
+            //pair.Key = 1;
+            //pair.Value = "AboElnour";
+
+            //Console.WriteLine(pair.Key);
+            //Console.WriteLine(pair.Value);
+
+
+
+
+
+
+
+
+
+
+            #endregion
+
+
+           
 
 
 
