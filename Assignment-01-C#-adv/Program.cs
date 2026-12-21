@@ -99,7 +99,9 @@ namespace Assignment_01_C__adv
             #endregion
 
             #region Q6
+            //Q6: What is a generic interface? Write IRepository<T>.  
 
+            // generic Interface is an interface that uses a type parameter T to work with different data types
 
 
 
