@@ -148,13 +148,21 @@ namespace Assignment_01_C__adv
 
             //  The new() constraint requires the type to have a public parameterless constructor
 
-        //    class Factory<T> where T : new()
-        //{
-        //    public T Create()
-         //    {
-        //        return new T();
-        //    }
-        //}
+            //    class Factory<T> where T : new()
+            //{
+            //    public T Create()
+            //    {
+            //        return new T();
+            //    }
+            //}
+
+            #endregion
+
+
+            #region Q13
+       // Q13: What does the 'default' keyword do in generics ?
+
+          //  The default keyword returns the default value of a specified type
 
             #endregion
 
@@ -175,7 +183,6 @@ namespace Assignment_01_C__adv
 
 
 
-
-    }
+        }
     }
 }
